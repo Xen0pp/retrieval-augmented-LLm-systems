@@ -1,0 +1,109 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+env.bak/
+venv.bak/
+conda-env/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.atom/
+.elixir_ls/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+.jupyterlab-settings/
+*.nbconvert.ipynb
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+coverage.xml
+*.cover
+.coverage.*
+
+# Logs & Cache
+*.log
+logs/
+*.pot
+pip-log.txt
+pip-delete-this-directory.txt
+.cache
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# Data Files (Optional - uncomment if needed)
+# *.csv
+# *.xlsx
+# *.parquet
+# data/
+# datasets/
+
+# LLM Model Cache
+.langchain_cache/
+*.gguf
+*.model
+
+# OS Files
+Thumbs.db
+.DS_Store
+*.bak
+*.tmp
+
+# Documentation Build
+site/
+docs/_build/
+
+# Misc
+.env.swp
+*.orig
+.env.bak
